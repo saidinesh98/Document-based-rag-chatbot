@@ -1,0 +1,17 @@
+langchain 
+langchain-docling 
+langchain-huggingface 
+flask
+langchain_community
+langchain_core
+ollama
+docling
+docling_core
+pytesseract
+fitz
+sentencepiece
+chromadb==1.0.15
+presidio-analyzer 
+presidio-anonymizer
+python -m spacy download en_core_web_lg (en-core-web-lg==3.8.0)
+groq
